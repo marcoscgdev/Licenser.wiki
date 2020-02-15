@@ -1,1 +1,0 @@
-Go [home](https://github.com/marcoscgdev/Licenser/wiki/Home).
